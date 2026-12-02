@@ -1,0 +1,4 @@
+{"client_id":"https://raw.githubusercontent.com/sg552/i246-mcp-client/main/client.json",
+ "client_name":"i246-probe-client","redirect_uris":["https://example.com/i246/callback"],
+ "grant_types":["authorization_code"],"response_types":["code"],
+ "token_endpoint_auth_method":"none","scope":"mcp"}
